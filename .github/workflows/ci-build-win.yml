@@ -22,7 +22,7 @@ concurrency:
 jobs:
   presubmit:
     name: "Presubmit-Win"
-    runs-on: Windows_x64
+    runs-on: windows-x86-n2-16
     defaults:
       run:
         shell: pwsh
